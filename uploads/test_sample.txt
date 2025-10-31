@@ -1,0 +1,15 @@
+
+Python Programming Basics
+
+Variables and Data Types:
+Python supports multiple data types including integers, floats, strings, and booleans.
+Variables are created using simple assignment: x = 10
+
+Control Flow:
+Python uses if-else statements for conditional execution.
+For loops and while loops are used for iteration.
+
+Functions:
+Functions are defined using the def keyword.
+Functions can accept parameters and return values.
+        

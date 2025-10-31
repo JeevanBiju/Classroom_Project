@@ -1,0 +1,21 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+pymongo==4.4.0
+python-multipart==0.0.6
+pydantic==1.10.12
+aiofiles==23.1.0
+pyyaml==6.0
+# Use numpy/opencv versions compatible with Python 3.9
+numpy==1.23.5
+opencv-python==4.5.5.64
+PyMuPDF==1.22.5
+# rapidfuzz newer releases may require newer Python; pin a 3.9-compatible version
+rapidfuzz==2.13.7
+python-dotenv==1.0.0
+requests==2.31.0
+
+# NOTE: ultralytics and torch are optional heavy packages; they often require platform-specific
+# wheels and may not have wheels for Python 3.9 on all systems. If you need the CV pipeline,
+# install a torch + ultralytics combination compatible with Python 3.9 manually. Example (CPU):
+#   pip install "torch==1.13.1+cpu" torchvision==0.14.1+cpu -f https://download.pytorch.org/whl/torch_stable.html
+#   pip install ultralytics
